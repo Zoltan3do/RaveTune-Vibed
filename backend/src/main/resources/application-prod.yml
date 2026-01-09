@@ -1,0 +1,20 @@
+# Configurazione per produzione con PostgreSQL
+# Per usare: java -jar app.jar --spring.profiles.active=prod
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ravetune
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+
