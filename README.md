@@ -64,7 +64,7 @@ RaveTune/
 
 ### ⚡ Setup Veloce (Nessuna Configurazione!)
 
-Il progetto usa **H2** (database in-memory) di default. **NON serve installare database!**
+Il progetto usa **H2** (database in-memory) di default. **NON serve installare database!** (momentaneamente)
 
 #### Backend
 ```bash
